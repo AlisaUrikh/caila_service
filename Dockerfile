@@ -4,7 +4,6 @@ COPY requirements.txt .
 RUN pip3 install -r ./requirements.txt
 
 COPY src/* /app/
-COPY config.py /app/
 WORKDIR /app
 
 ENTRYPOINT ["python", "main.py"]
