@@ -1,1 +1,4 @@
 git+https://github.com/just-ai/mlp-python-sdk.git@release
+pydantic
+python-dotenv
+requests
